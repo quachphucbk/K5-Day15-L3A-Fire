@@ -22,7 +22,7 @@ Canvas đủ 7 dòng: [canvas.md](canvas.md).
 
 ## Trạng thái CP1
 
-Repo công khai; đã có TEAMS.md và Canvas. Hiện một người triển khai, chưa đủ nhóm 3–5 người theo đề và chưa có xác nhận BTC chấp nhận nộp cá nhân. Chưa nộp form CP1; không khai nộp đúng hạn.
+Repo công khai; đã có TEAMS.md và Canvas. Fire có một người triển khai; BTC đã chấp thuận làm cá nhân theo xác nhận của Quách Ngọc Phúc ngày 28/11/2026. Chưa nộp form CP1; không khai nộp đúng hạn.
 
 Chưa có bằng chứng pain, số impact, kết quả đánh giá hay AI thật. Mã starter hiện nằm trong bản làm việc trên máy, chưa đưa lên repo này; chưa có lệnh chạy sản phẩm từ repo. Phỏng vấn/khảo sát tạm hoãn. Dự kiến phân tích data/preclass/ có mẫu số và script tái lập; không đăng nguyên data BTC.
 
