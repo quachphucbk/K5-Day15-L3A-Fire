@@ -1,0 +1,6 @@
+FIRE — BẢN LAB CẬP NHẬT SAU CP4
+Tạo thực tế: 2026-11-28T20:09:35+07:00
+Model: gpt-6-luna. Lượt 1→2→3→4: 15/24 →21/24 →23/24 →24/24; tất cả Codex chấm sơ bộ, chưa người kiểm.
+Đã có: code chạy AI thật, spec, trace các lượt, benchmark/metric, data card, phân tích metadata tái lập, 50 phiên mô phỏng seed42, 3 kịch bản/2 mức giá, demo video log CLI Luna hiện tại, slide PDF và reflection nháp.
+Chưa đủ đầy đủ rubric: pain chưa được xác minh; 0/24 câu từ nguồn thật; chưa người thứ hai hiệu chuẩn; reflection cần Phúc tự hoàn thiện; video mới là log-render gpt-6-luna, không phải quay màn hình; không khai nộp đúng hạn.
+Kết luận: ITERATE. Không nói đạt toàn bài chỉ vì điểm benchmark 100%.

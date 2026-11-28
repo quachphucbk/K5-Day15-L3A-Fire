@@ -10,3 +10,5 @@ Chưa phỏng vấn, khảo sát, chấm output AI thật hoặc đo chi phí; k
 2026-11-28T14:27:24+07:00: Codex đọc output API thật và chấm sơ bộ 24 câu theo rubric/bài, ghi lý do từng câu. Chưa được Phúc hoặc người thứ hai kiểm; không khai đây là chấm tay đã hiệu chuẩn. Chỉ sửa pass/ghi_chu của run-1.
 
 2026-11-28T14:32:14+07:00: Codex chấm sơ bộ lượt gpt-6-luna theo cùng expected/metric, chỉ điền pass/ghi_chu; không đổi đầu vào hoặc kết quả lượt 1.
+
+2026-11-28T20:09:35+07:00: Codex sửa policy chung/validator, chạy/chấm sơ bộ lượt 3/4, mô phỏng 50 phiên, viết báo cáo/PDF và reflection nháp cần chủ bài duyệt. Không bịa bằng chứng hoặc lời reflection cá nhân đã xác nhận.

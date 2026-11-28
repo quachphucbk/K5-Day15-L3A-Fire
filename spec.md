@@ -99,3 +99,11 @@ Quách Ngọc Phúc: người làm cá nhân; Codex hỗ trợ dựng khung, so�
 | 2026-11-28T14:27:24+07:00 | Chạy OpenAI thật lượt 1 và ghi điểm Codex sơ bộ 15/24, không đổi metric/benchmark | Tiến hành CP3, lưu lỗi và giới hạn trung thực |
 
 | 2026-11-28T14:32:14+07:00 | Đổi .env sang gpt-6-luna, chạy run-2@20261128-143046, điểm Codex sơ bộ 21/24 | Yêu cầu Phúc so sánh model; sau CP4, giữ nguyên chuẩn/bộ thử và mọi kết quả lượt 1 |
+
+| 2026-11-28T20:04:47+07:00 | Cải tiến nhóm thiếu ý/bước tiếp: prompt phân biệt hỏi kiến thức và yêu cầu hành động; not_found/refuse có đường đi tiếp bằng policy chung | Nhắm lỗi quyền/thiếu bước tiếp từ lượt 2; không so khớp câu thử và không đổi chuẩn/bộ thử |
+
+## Cập nhật §8 — chi phí đã đo
+
+50 phiên thật, seed 42, simulate-1@20261128-200732; theo tỷ lệ Codex sơ bộ lượt 4. Luna chi phí/task $0.00009316; cơ sở 145 người $0.100132/tháng. Giá Sol chỉ đổi đơn giá. Xem cost/cost-estimate.md; tất cả giả định adoption và impact có nhãn.
+
+| 2026-11-28T20:09:35+07:00 | Hoàn thiện lượt 3/4, mô phỏng 50 phiên, báo cáo chi phí và bản PDF | Sau CP4; chuẩn/bộ thử không đổi, điểm chưa người xác nhận |

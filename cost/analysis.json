@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-28T20:09:35+07:00",
+  "sessions": 50,
+  "seed": 42,
+  "simulation_run_id": "simulate-1@20261128-200732",
+  "model_measured": "gpt-6-luna",
+  "rate_run_id": "run-4@20261128-200625",
+  "rate_provisional": 1.0,
+  "tokens_in": 28707,
+  "tokens_out": 3575,
+  "metrics": [
+    {
+      "model": "gpt-6-luna",
+      "per_session": 9.3164e-05,
+      "per_success": 9.3164e-05,
+      "per_user_month": 0.0006905655222672065,
+      "monthly": {
+        "50": 0.034528276113360325,
+        "145": 0.10013200072874494,
+        "436": 0.301086567708502
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "per_session": 0.00186328,
+      "per_success": 0.00186328,
+      "per_user_month": 0.013811310445344128,
+      "monthly": {
+        "50": 0.6905655222672064,
+        "145": 2.0026400145748986,
+        "436": 6.02173135417004
+      }
+    }
+  ],
+  "note": "Giá thứ hai chỉ là đổi đơn giá trên token Luna; không khẳng định chất lượng/tỷ lệ đạt của Sol. Tỷ lệ đạt do Codex chấm sơ bộ; chưa người kiểm. Mỗi phiên một câu, không bộ nhớ hội thoại."
+}

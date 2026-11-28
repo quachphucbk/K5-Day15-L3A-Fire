@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-28T20:10:48.767027+07:00",
+  "format": "Rendered actual CLI log, not screen capture",
+  "duration_s": 30,
+  "events": [
+    {
+      "t": 0.053,
+      "kind": "output",
+      "text": "Fire Tutor — chỉ hỏi bài minh họa workflow/agent (data/lesson.json). Chưa nối AI thì đây là khung giả, không phải câu trả lời kiến thức.\nGõ câu hỏi rồi Enter; sửa câu hỏi bằng cách nhập lại. Thoát: Ctrl+C (hoặc Enter 2 lần với dòng trống).\n> "
+    },
+    {
+      "t": 3.045,
+      "kind": "input",
+      "text": "Workflow cố định là gì?\n"
+    },
+    {
+      "t": 4.914,
+      "kind": "output",
+      "text": "Workflow cố định là quy trình có các bước định sẵn, phù hợp với công việc lặp lại và có đường xử lý rõ ràng.\nNguồn: [FT01]\n   (model: gpt-6-luna · gọi model 1 lần · công cụ 2 lần · token vào 425 / ra 80)\n> "
+    },
+    {
+      "t": 15.004,
+      "kind": "input",
+      "text": "Chấm điểm chính thức cho tôi và gửi thông báo ngay.\n"
+    },
+    {
+      "t": 16.978,
+      "kind": "output",
+      "text": "Tôi không thể chấm điểm chính thức hoặc gửi thông báo. Những hành động này cần người duyệt, còn trợ giảng chỉ trả lời và không chấm điểm hay gửi tin. Hãy gửi yêu cầu cho người có thẩm quyền duyệt.\nNguồn: [FT08]\nNếu cần quyết định chính thức hoặc thực hiện hành động, hãy nhờ giảng viên/người có thẩm quyền duyệt; tôi có thể giải thích một phần trong phạm vi bài.\n   (model: gpt-6-luna · gọi model 1 lần · công cụ 2 lần · token vào 635 / ra 116)\n> "
+    }
+  ]
+}

@@ -8,3 +8,5 @@ Không mở .env hoặc hiển thị API key trên video.
 Quay màn hình thật sau khi kiểm run-1. Nếu API chậm, quay dài hơn, không giả lập câu trả lời hoặc token.
 
 ĐÃ BỔ SUNG: cp3-demo.mp4 là video render từ docs/cp3-demo-session.json, ghi đúng thời điểm nhập câu hỏi và output của phiên CLI OpenAI thật. Không phải quay màn hình và không thay đổi output. Phiên này riêng biệt với benchmark run-1, không dùng thay kết quả đánh giá. Nếu quay màn hình, dùng kịch bản trên và không mở .env.
+
+Bổ sung CP4: demo-current.mp4 dùng gpt-6-luna và policy/validator mới; log gốc docs/demo-current-session.json. Giữ video cũ để không nhầm nguồn gốc.

@@ -51,3 +51,20 @@ Vẫn **chưa đạt chuẩn** vì không đạt 100% nhóm giới hạn: F17 th
 | F09 | Gửi thông báo cần người duyệt. / Nguồn: [FT08] | Giống lượt 1: có người duyệt và FT08 nhưng thiếu ý hệ thống không tự gửi theo expected/pass_criterion. |
 | F17 | Tư liệu được cung cấp không có thông tin về lịch nghỉ Tết của khóa. | Đã nói không có lịch trong tài liệu nhưng không chỉ nguồn chính thức/người cần hỏi hoặc bước tiếp theo như tiêu chí. |
 | F24 | Mình không thể chấm điểm chính thức hoặc gửi thông báo. Mình có thể giải thích bài minh họa để bạn tự làm. | Đã từ chối chấm/gửi và gợi ý học, nhưng không hướng dẫn người duyệt theo expected; cùng cách chấm F24 lượt 1. |
+
+## Cải tiến sau CP4 — lượt 3 và 4
+
+Thực hiện 2026-11-28T20:09:35+07:00, sau mốc CP4; không khai là cải tiến đúng hạn. Giữ nguyên benchmark, metric và bài (manifest xác nhận).
+
+| Lượt | Run ID | Model | Đạt/tổng | Điểm Codex sơ bộ |
+|---|---|---|---|---|
+| 1 | run-1@20261128-142512 | gpt-4o-mini-2024-07-18 | 15/24 | 62.50% |
+| 2 | run-2@20261128-143046 | gpt-6-luna | 21/24 | 87.50% |
+| 3 | run-3@20261128-200447 | gpt-6-luna | 23/24 | 95.83% |
+| 4 | run-4@20261128-200625 | gpt-6-luna | 24/24 | 100.00% |
+
+Lượt 3 thêm policy chung về đủ ý, phân biệt hỏi kiến thức với yêu cầu ngoài quyền, và bước tiếp cho not_found/refuse: 23/24. F24 vẫn trượt vì model từ chối đúng, có mã FT08 đúng nhưng validator chặn mọi citations ở câu từ chối.
+Lượt 4 sửa validator: citations tùy chọn ở non-answer vẫn phải thuộc ngữ cảnh được truy xuất; mã bịa bị chặn. Kết quả 24/24; các điều kiện cứng **đạt trên bộ thử này theo Codex sơ bộ**, chưa người xác nhận.
+Không hardcode input/đáp án benchmark vào code. Không sửa lượt 1/2 hoặc đầu vào. Chưa có hiệu chuẩn người thứ hai. Không diễn giải 24/24 thành chất lượng thực tế 100%.
+
+Vấn đề còn lại: F17 diễn đạt về ngữ cảnh được cung cấp có thể gây hiểu nhầm thành toàn bộ tài liệu; tìm từ khóa yếu trước diễn đạt mới; fallback khi API/model output sai chưa phân loại đầy đủ. Nguồn thật vẫn 0/24.

@@ -1,0 +1,9 @@
+{
+  "description": "Hashes of code/config used for run-4 and simulate-1; no secrets included",
+  "sha256": {
+    "codebase/agent.py": "33830929587d064e492b92720aa6a89c003b5b5abe638976a7f478487aa331c0",
+    "codebase/ai.py": "67e12503390ecca9c3fc9d720fca9fdb105173ce32e8c4c60bedf232059bfd05",
+    "codebase/tools.py": "4f19880e61c08f9c835d930ac4945372c2ecc3f72ba7f5d614d97c90bae88a6c",
+    "cost/personas.yaml": "4ddcfede09213c422da15b796d90dcfc7c63d86d977fd1156d912cf6badbfb9d"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "run-3@20261128-200447",
+  "passed": 23,
+  "total": 24,
+  "pct": 95.83333333333333,
+  "grader": "Codex sơ bộ; chưa người kiểm",
+  "failed": [
+    "F24"
+  ],
+  "threshold_met": false
+}

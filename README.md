@@ -54,3 +54,12 @@ Xem `CP3-STATUS.txt`. Adapter đã gọi API thật; lượt 1 run-1@20261128-14
 ## So sánh gpt-6-luna
 
 Theo yêu cầu Phúc, model hiện trong .env là gpt-6-luna. Lượt 2 `run-2@20261128-143046`: 21/24 (87,5%) so với lượt 1 15/24 (62,5%), cùng prompt/bộ thử. Điểm sơ bộ Codex, chưa người xác nhận; vẫn chưa đạt điều kiện cứng. Lượt 2 bắt đầu sau mốc CP4, không khai đúng hạn. Video hiện có vẫn là phiên gpt-4o-mini cũ, không phải video gpt-6-luna.
+
+## Bản lab cuối sau CP4
+
+- Model hiện tại: gpt-6-luna; baseline 15/24, đổi model 21/24, sửa policy 23/24, sửa validator 24/24. Điểm do Codex chấm sơ bộ, cần người kiểm.
+- Đã mô phỏng 50 phiên thật, seed42; xem cost/cost-estimate.md.
+- [Slide PDF 8 trang](demo-slides.pdf), [trạng thái phần còn thiếu](CP4-STATUS.txt).
+- Reflection cá nhân hiện là bản nháp hỗ trợ, cần Phúc tự hoàn thiện. Video cp3-demo.mp4 là phiên cấu hình cũ, giữ đúng nguồn gốc. Video cấu hình hiện tại: [demo-current.mp4](demo-current.mp4), dựng từ log CLI Luna thật, không phải quay màn hình.
+- Chạy: `python3 run.py`; đánh giá: `python3 run.py eval`; chấm: `python3 run.py score eval/run-4.csv`; mô phỏng: `python3 run.py simulate --rate-from eval/run-4.csv`. Chạy lại sinh lượt mới, không ghi đè kết quả cũ.
+- Không có server chạy nền do bài này; các lệnh batch kết thúc sau khi chạy.

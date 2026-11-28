@@ -1,0 +1,12 @@
+{
+  "run_id": "run-4@20261128-200625",
+  "model": "gpt-6-luna",
+  "passed": 24,
+  "total": 24,
+  "pct": 100,
+  "grader": "Codex sơ bộ; chưa người kiểm/hiệu chuẩn",
+  "threshold_met_provisionally": true,
+  "note": "Chỉ đạt trên 24 câu tự viết, không khẳng định chất lượng thực tế hoặc đạt toàn rubric.",
+  "tokens_in": 14013,
+  "tokens_out": 2031
+}
