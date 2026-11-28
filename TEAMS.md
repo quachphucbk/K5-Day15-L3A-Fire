@@ -9,4 +9,4 @@
 |---|---|---|---|---|
 | 1 | Quách Ngọc Phúc | 2A202603665 | Đội trưởng | Thiết kế, code, đánh giá, tài liệu và demo Fire Tutor |
 
-Hiện có một người triển khai; cần BTC chấp nhận nộp cá nhân hoặc bổ sung đủ nhóm 3–5 người theo đề.
+Fire có một người triển khai. BTC đã chấp thuận làm cá nhân theo xác nhận của Quách Ngọc Phúc ngày 28/11/2026.
