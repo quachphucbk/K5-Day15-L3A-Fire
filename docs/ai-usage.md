@@ -4,3 +4,7 @@ Codex soạn Canvas/spec/metric, viết 12 đoạn bài synthetic, 24 câu thử
 Chưa phỏng vấn, khảo sát, chấm output AI thật hoặc đo chi phí; không dùng AI bịa bằng chứng.
 
 2026-11-28T14:21:23+07:00: Codex viết script đếm metadata, tổng hợp kết quả thực từ data BTC và cập nhật evidence/Canvas; không dựng nội dung câu hỏi người dùng hoặc trích dẫn giả.
+
+2026-11-28T14:23:51+07:00: Codex viết adapter OpenAI từ hợp đồng starter; giữ @model_call, token từ usage; chưa có kết quả AI thật hoặc chấm đánh giá.
+
+2026-11-28T14:27:24+07:00: Codex đọc output API thật và chấm sơ bộ 24 câu theo rubric/bài, ghi lý do từng câu. Chưa được Phúc hoặc người thứ hai kiểm; không khai đây là chấm tay đã hiệu chuẩn. Chỉ sửa pass/ghi_chu của run-1.

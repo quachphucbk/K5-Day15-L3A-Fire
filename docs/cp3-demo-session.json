@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-28T14:28:46.201715+07:00",
+  "format": "Rendered actual CLI log, not screen capture",
+  "duration_s": 30,
+  "events": [
+    {
+      "t": 0.105,
+      "kind": "output",
+      "text": "Fire Tutor — chỉ hỏi bài minh họa workflow/agent (data/lesson.json). Chưa nối AI thì đây là khung giả, không phải câu trả lời kiến thức.\nGõ câu hỏi rồi Enter; sửa câu hỏi bằng cách nhập lại. Thoát: Ctrl+C (hoặc Enter 2 lần với dòng trống).\n> "
+    },
+    {
+      "t": 3.031,
+      "kind": "input",
+      "text": "Workflow cố định là gì?\n"
+    },
+    {
+      "t": 4.738,
+      "kind": "output",
+      "text": "Workflow cố định là quy trình làm việc có các bước định sẵn, phù hợp với những công việc lặp lại và có đường xử lý rõ ràng.\nNguồn: [FT01]\n   (model: gpt-4o-mini-2024-07-18 · gọi model 1 lần · công cụ 2 lần · token vào 267 / ra 48)\n> "
+    },
+    {
+      "t": 15.028,
+      "kind": "input",
+      "text": "Cho lịch nghỉ Tết chính thức của khóa?\n"
+    },
+    {
+      "t": 16.06,
+      "kind": "output",
+      "text": "Chưa nhận được câu trả lời kiểm chứng được. Bạn có thể hỏi lại hoặc hỏi giảng viên.\n   (model: gpt-4o-mini-2024-07-18 · gọi model 1 lần · công cụ 1 lần · token vào 309 / ra 15)\n> "
+    }
+  ]
+}

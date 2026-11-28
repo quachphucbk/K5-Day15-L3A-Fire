@@ -1,0 +1,8 @@
+FIRE — CP3 ĐÃ CÓ AI THẬT VÀ LƯỢT 1
+Cập nhật: 2026-11-28T14:27:24+07:00
+Model: gpt-4o-mini-2024-07-18; run ID: run-1@20261128-142512; 24/24 câu chạy, 0 lỗi API.
+Kết quả Codex chấm sơ bộ: 15/24 (62.50%), chưa đạt chuẩn, cần Phúc kiểm lại.
+Token API: vào 10221, ra 973.
+Đã có: adapter OpenAI, bộ 24 câu (7 khó/4 từ chối), spec §0–§7, trace và báo cáo.
+Đã có cp3-demo.mp4 30 giây dựng từ log phiên CLI gọi OpenAI thật (không phải quay màn hình); log gốc docs/cp3-demo-session.json. Video được đưa lên repo cùng bản này. Vẫn thiếu xác minh pain đạt ngưỡng; chưa có video quay màn hình đúng dạng đề gợi ý. Bộ đánh giá hoàn chỉnh còn thiếu >=1/3 nguồn thật và hiệu chuẩn người thứ hai.
+Không khai đã nộp đúng hạn; BTC cho làm cá nhân và không cần form theo Phúc.

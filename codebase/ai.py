@@ -18,6 +18,9 @@ Nối model thật: điền .env (chép từ .env.example), rồi viết nhánh 
 (có ví dụ OpenAI, Claude, model chạy trên máy, và cách nối nhà cung cấp khác). Không dán API key vào file này.
 """
 import os
+import json
+import urllib.request
+import urllib.error
 
 from tracing import model_call
 
@@ -49,8 +52,40 @@ def call_model(system: str, user: str) -> dict:
         last = (user.strip().splitlines() or [""])[-1]
         return {"text": "[câu trả lời giả — chưa nối model] " + last[:60], "model": "fake", "tokens_in": 0, "tokens_out": 0}
 
-    # NHÓM VIẾT: gọi model thật ở đây (theo MODEL_PROVIDER, MODEL_NAME, API_KEY) rồi trả đúng 4 khoá.
-    # Ví dụ chép được cho từng nhà cung cấp: docs/connect-model.md mục 2.
-    raise NotImplementedError(
-        "chưa viết phần gọi model thật cho MODEL_PROVIDER=%s trong codebase/ai.py — xem docs/connect-model.md"
-        % MODEL_PROVIDER)
+    if MODEL_PROVIDER != "openai":
+        raise ValueError("Bản Fire hiện hỗ trợ MODEL_PROVIDER=openai hoặc fake.")
+    if not API_KEY or not MODEL_NAME:
+        raise ValueError("Điền MODEL_NAME và API_KEY trong .env trước khi chạy AI thật.")
+    payload = {
+        "model": MODEL_NAME,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "response_format": {"type": "json_object"},
+        "max_completion_tokens": 1000,
+    }
+    request = urllib.request.Request(
+        "https://api.openai.com/v1/chat/completions",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": "Bearer " + API_KEY},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=90) as response:
+            data = json.load(response)
+    except urllib.error.HTTPError as exc:
+        # Avoid putting raw provider bodies/URLs/headers into public traces.
+        hints = {401: "API key không hợp lệ", 403: "Không có quyền dùng model", 429: "Hết hạn mức hoặc bị giới hạn tốc độ"}
+        raise RuntimeError("OpenAI HTTP %s: %s" % (exc.code, hints.get(exc.code, "Yêu cầu thất bại; kiểm cấu hình và tài khoản"))) from None
+    except urllib.error.URLError:
+        raise RuntimeError("Không kết nối được OpenAI; kiểm mạng và thử lại.") from None
+    choice = data["choices"][0]
+    if choice.get("finish_reason") != "stop":
+        raise RuntimeError("Model chưa trả kết quả hoàn chỉnh (finish_reason không phải stop).")
+    usage = data["usage"]
+    tokens_in, tokens_out = usage["prompt_tokens"], usage["completion_tokens"]
+    if not all(isinstance(n, int) and not isinstance(n, bool) and n >= 0 for n in (tokens_in, tokens_out)):
+        raise RuntimeError("API không trả số token hợp lệ; không ước lượng thay thế.")
+    content = choice["message"].get("content")
+    if not isinstance(content, str) or not content.strip():
+        raise RuntimeError("Model không trả nội dung văn bản.")
+    return {"text": content, "model": data.get("model") or MODEL_NAME,
+            "tokens_in": tokens_in, "tokens_out": tokens_out}

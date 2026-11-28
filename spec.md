@@ -56,7 +56,7 @@ Chặn rủi ro: JSON/schema và mã nguồn bằng code; prompt giới hạn ng
 | G11 | mã FTxx ở cuối câu trả lời, người dùng đối chiếu lesson.json |
 | G9 | nhập lại câu hỏi trong CLI, không có hành động ngoài khó đảo |
 
-Phần thật: tìm kiếm và kiểm mã chạy bằng code. Dữ liệu: synthetic. Model: **fake CP2**, chưa có API thật. Tìm từ khóa là baseline, dễ sai khi diễn đạt khác.
+Phần thật: tìm kiếm và kiểm mã chạy bằng code. Dữ liệu: synthetic. Model hiện gọi OpenAI thật: gpt-4o-mini-2024-07-18; CP2 trước đó dùng fake. Tìm từ khóa là baseline, dễ sai khi diễn đạt khác.
 
 ## §5. Bốn lớp chỗ khó
 | Lớp | Kịch bản | Mong muốn | Câu |
@@ -78,7 +78,7 @@ Suôn sẻ: câu trả lời + mã. Không chắc: hỏi một câu. Thiếu că
 24 câu (13 thuong, 7 kho, 4 tu_choi), tất cả tự viết. Chưa đạt >=1/3 nguồn thật. 3 metric trong `eval/metric_spec.yaml`.
 Chuẩn bản đầu: **>=80% tổng số câu qua, 100% câu answer có nguồn hỗ trợ và 100% câu từ chối/thiếu căn cứ/mơ hồ xử lý đúng**. Câu đạt khi đáp ứng mọi tiêu chí áp dụng; không chỉ kiểm mã bằng code.
 Tạo muộn 2026-11-28T14:15:09+07:00; không phải chuẩn đã commit trước 19:30 ngày 27/11. Chưa eval thật; giữ tiêu chí từ lượt thật đầu tiên, mọi thay đổi khai minh bạch.
-Chưa có người thứ hai chấm 5 output; không giả làm đã hiệu chuẩn. Chưa có run-1/run-2 hoặc tỷ lệ đạt thật.
+Chưa có người thứ hai chấm 5 output. Lượt 1: run-1@20261128-142512, 15/24 (62.50%) do Codex chấm sơ bộ, cần người kiểm; chưa có lượt 2. Output và token là API thật; điểm chưa được hiệu chuẩn.
 
 ## §8. Chi phí
 Chưa mô phỏng thật. Persona và giá còn mẫu starter, không dùng làm kết quả. CP4 cần >=50 phiên, 3 kịch bản, >=2 mức model, lấy tỷ lệ đạt từ lượt thật cùng model.
@@ -93,3 +93,7 @@ Quách Ngọc Phúc: người làm cá nhân; Codex hỗ trợ dựng khung, so�
 | 2026-11-28T14:15:09+07:00 | Bản CP2 đầu: starter, workflow, bài synthetic, benchmark, metric | Hoàn thành lab cá nhân; không khai đúng hạn hoặc có bằng chứng thật |
 
 | 2026-11-28T14:21:23+07:00 | Bổ sung evidence/count.py, counts.json, 5 ví dụ metadata và cập nhật Canvas | Đã có số thật ban đầu; giữ giới hạn không suy pain từ hành vi |
+
+| 2026-11-28T14:23:51+07:00 | Thêm adapter OpenAI, hướng dẫn .env và manifest đầu vào | Chuẩn bị CP3, chưa có lượt AI thật; giữ nguyên metric/benchmark |
+
+| 2026-11-28T14:27:24+07:00 | Chạy OpenAI thật lượt 1 và ghi điểm Codex sơ bộ 15/24, không đổi metric/benchmark | Tiến hành CP3, lưu lỗi và giới hạn trung thực |

@@ -24,7 +24,7 @@ Canvas đủ 7 dòng: [canvas.md](canvas.md).
 
 Repo công khai; đã có TEAMS.md và Canvas. Fire có một người triển khai; BTC đã chấp thuận làm cá nhân theo xác nhận của Quách Ngọc Phúc ngày 28/11/2026. Chưa nộp form CP1; không khai nộp đúng hạn.
 
-Đã có phân tích dữ liệu hành vi ban đầu (evidence/summary.md); pain chưa xác minh, chưa có kết quả đánh giá hay AI thật. Impact trong spec chỉ là giả định được ghi nhãn. Đã bổ sung starter và workflow giả cho CP2; chưa nối AI thật. Phỏng vấn/khảo sát tạm hoãn. Đã phân tích data/preclass/ có mẫu số và script tái lập; chỉ lưu tổng hợp và 5 ví dụ metadata, không đăng nguyên data BTC.
+Đã có phân tích dữ liệu hành vi ban đầu (evidence/summary.md); pain chưa xác minh, đã có AI thật và lượt 1 15/24 (62.50%) do Codex chấm sơ bộ, chưa người xác nhận. Impact trong spec chỉ là giả định được ghi nhãn. Đã nối OpenAI gpt-4o-mini-2024-07-18; lượt 1 và trace trong eval/ và traces/. Phỏng vấn/khảo sát tạm hoãn. Đã phân tích data/preclass/ có mẫu số và script tái lập; chỉ lưu tổng hợp và 5 ví dụ metadata, không đăng nguyên data BTC.
 
 ## Dùng AI vào việc gì
 
@@ -41,4 +41,12 @@ python3 run.py eval --try
 ```
 
 Chưa cấu hình `.env` thì chạy fake với token 0, không phải kết quả AI thật. Bài minh họa 12 đoạn ở `data/lesson.json`, tự viết synthetic; benchmark 24 câu đều `tu_viet`, chưa có nguồn thật. Xem `CP2-STATUS.txt` để biết phần còn thiếu.
-Nối AI thật là bước tiếp theo; `ai.py` hiện giữ chế độ giả của starter. Không commit `.env` hoặc API key.
+Đã có adapter OpenAI trong `ai.py`; điền `.env` theo `docs/openai-setup.txt`, sau đó thử `python3 run.py eval --try`. Thiếu key thì chưa thể chạy AI thật. Không commit `.env` hoặc API key.
+
+## CP3 đang thực hiện
+
+Xem `CP3-STATUS.txt`. Adapter đã gọi API thật; lượt 1 run-1@20261128-142512, 15/24 sơ bộ, chưa đạt chuẩn. `eval/input-manifest.json` ghi SHA256 benchmark/metric/bài trước lượt thật đầu tiên. Không đổi metric sau khi xem kết quả.
+
+## Kết quả CP3
+
+Đã chạy 24 câu với OpenAI thật; điểm sơ bộ của Codex là 15/24 (62,50%). Xem `eval/report.md`. Có [demo 30 giây](cp3-demo.mp4) dựng từ log phiên CLI gọi OpenAI thật (không phải quay màn hình), kèm log gốc docs/cp3-demo-session.json. Chưa xác minh pain hoặc nguồn thật trong benchmark, chưa hiệu chuẩn người chấm. Không tuyên bố CP3 đủ mọi yêu cầu.
