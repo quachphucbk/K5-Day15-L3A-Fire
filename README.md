@@ -24,8 +24,21 @@ Canvas đủ 7 dòng: [canvas.md](canvas.md).
 
 Repo công khai; đã có TEAMS.md và Canvas. Fire có một người triển khai; BTC đã chấp thuận làm cá nhân theo xác nhận của Quách Ngọc Phúc ngày 28/11/2026. Chưa nộp form CP1; không khai nộp đúng hạn.
 
-Chưa có bằng chứng pain, số impact, kết quả đánh giá hay AI thật. Mã starter hiện nằm trong bản làm việc trên máy, chưa đưa lên repo này; chưa có lệnh chạy sản phẩm từ repo. Phỏng vấn/khảo sát tạm hoãn. Dự kiến phân tích data/preclass/ có mẫu số và script tái lập; không đăng nguyên data BTC.
+Đã có phân tích dữ liệu hành vi ban đầu (evidence/summary.md); pain chưa xác minh, chưa có kết quả đánh giá hay AI thật. Impact trong spec chỉ là giả định được ghi nhãn. Đã bổ sung starter và workflow giả cho CP2; chưa nối AI thật. Phỏng vấn/khảo sát tạm hoãn. Đã phân tích data/preclass/ có mẫu số và script tái lập; chỉ lưu tổng hợp và 5 ví dụ metadata, không đăng nguyên data BTC.
 
 ## Dùng AI vào việc gì
 
 Codex hỗ trợ đọc đề và soạn bản CP1. Người triển khai kiểm lại phạm vi và thông tin trước khi nộp. Không tạo người phỏng vấn, trích dẫn hoặc kết quả giả.
+
+## Chạy khung CP2
+
+Python 3.10+, không cần cài thư viện ngoài. Từ thư mục repo:
+
+```bash
+python3 run.py
+python3 run.py check
+python3 run.py eval --try
+```
+
+Chưa cấu hình `.env` thì chạy fake với token 0, không phải kết quả AI thật. Bài minh họa 12 đoạn ở `data/lesson.json`, tự viết synthetic; benchmark 24 câu đều `tu_viet`, chưa có nguồn thật. Xem `CP2-STATUS.txt` để biết phần còn thiếu.
+Nối AI thật là bước tiếp theo; `ai.py` hiện giữ chế độ giả của starter. Không commit `.env` hoặc API key.

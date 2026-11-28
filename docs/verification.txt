@@ -1,0 +1,7 @@
+Kiểm tra bản CP2 ngày 28/11/2026:
+- run.py check: 24 câu, 13 thường, 7 khó, 4 từ chối, 3 metric.
+- Cảnh báo còn lại: nguồn thật 0/24; một thành viên (BTC đã chấp thuận cá nhân).
+- Smoke checks: tìm đoạn, input rỗng/dài, JSON sai, mã sai, mã hợp lệ và nhánh từ chối đều qua. Các output dùng stub để kiểm code, không phải kết quả AI thật.
+- eval --try: 3/3 câu đi hết luồng fake, token 0; harness trả exit 1 để cảnh báo chưa nối model thật, đúng dự kiến.
+- run.py, tracing.py, run_eval.py và simulate.py giữ nguyên từ starter.
+- Chưa có run-1.csv, tỷ lệ đạt, chi phí thật hay bằng chứng người dùng.

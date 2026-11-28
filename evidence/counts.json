@@ -1,0 +1,99 @@
+{
+  "definitions": "All supplied rows; video_question subset; short <=20 chars; long >=500 chars; repeat <=10min same learner+transcript. Exploratory, thresholds set before aggregate run.",
+  "source_sha256": {
+    "learners.csv": "b4893d7154b01ec8c16cc394d084f89b083da9f759ed3b3e24d9e99e4eeb4c60",
+    "events.csv": "0abe334fe9b324f6dac84ab263596659d20cf45fd63080bfd542c6bcf807738e",
+    "chat.csv": "ecf9e30f65804125a562c4d3d6cf4119d83dc6821779c0dec39d9331b8e0b09c"
+  },
+  "accounts": 721,
+  "active_people": 436,
+  "chat_rows": 1260,
+  "chat_channels": {
+    "video_question": 1108,
+    "video_discussion_reply": 151,
+    "session_question": 1
+  },
+  "video_questions": {
+    "x": 1108,
+    "N": 1260,
+    "pct": 87.94
+  },
+  "video_people_among_active": {
+    "x": 145,
+    "N": 436,
+    "pct": 33.26
+  },
+  "short_video_questions": {
+    "x": 183,
+    "N": 1108,
+    "pct": 16.52
+  },
+  "long_video_questions": {
+    "x": 3,
+    "N": 1108,
+    "pct": 0.27
+  },
+  "video_questions_missing_transcript": {
+    "x": 0,
+    "N": 1108,
+    "pct": 0.0
+  },
+  "zero_length_video_replies": {
+    "x": 0,
+    "N": 1108,
+    "pct": 0.0
+  },
+  "repeat_video_questions": {
+    "x": 561,
+    "N": 1108,
+    "pct": 50.63
+  },
+  "examples": [
+    {
+      "id": "C00009",
+      "channel": "video_question",
+      "transcript": "Day01/d01-r1-v01.txt",
+      "do_dai_cau_hoi": "15",
+      "do_dai_tra_loi": "159",
+      "asked_at": "2026-11-11T11:25:17.739642+00:00"
+    },
+    {
+      "id": "C00017",
+      "channel": "video_question",
+      "transcript": "Day03/d03-r2-v05.txt",
+      "do_dai_cau_hoi": "16",
+      "do_dai_tra_loi": "370",
+      "asked_at": "2026-11-11T17:49:23.512110+00:00"
+    },
+    {
+      "id": "C00018",
+      "channel": "video_question",
+      "transcript": "Day01/d01-r1-v03.txt",
+      "do_dai_cau_hoi": "20",
+      "do_dai_tra_loi": "365",
+      "asked_at": "2026-11-11T03:05:46.463714+00:00"
+    },
+    {
+      "id": "C00020",
+      "channel": "video_question",
+      "transcript": "Day07/d07-r2-v01.txt",
+      "do_dai_cau_hoi": "11",
+      "do_dai_tra_loi": "316",
+      "asked_at": "2026-11-14T01:04:06.125195+00:00"
+    },
+    {
+      "id": "C00021",
+      "channel": "video_question",
+      "transcript": "Day03/d03-r2-v03.txt",
+      "do_dai_cau_hoi": "9",
+      "do_dai_tra_loi": "548",
+      "asked_at": "2026-11-11T07:03:34.269661+00:00"
+    }
+  ],
+  "limits": [
+    "No raw question or answer text. Cannot measure ambiguity, correctness, citations, satisfaction or time saved.",
+    "Repeat questions may be follow-up learning, not failure. Short questions may be clear in video context.",
+    "Active learner denominator from events, not all registered accounts. Do not generalize to entire cohort.",
+    "This supports contextual Q&A demand, not the original pain claim of wasted time searching passages."
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "code": "FT01",
+    "title": "Workflow",
+    "text": "Workflow cố định có các bước định sẵn. Nó phù hợp khi công việc lặp lại và đường xử lý rõ."
+  },
+  {
+    "code": "FT02",
+    "title": "Agent",
+    "text": "Agent dùng mô hình để chọn bước tiếp theo hoặc công cụ cần gọi theo đầu vào. Không phải mọi chatbot đều cần agent."
+  },
+  {
+    "code": "FT03",
+    "title": "Công cụ",
+    "text": "Công cụ có hợp đồng gồm tên, đầu vào, đầu ra và tác động ra ngoài. Hàm tra cứu chỉ đọc không tự gửi tin hoặc sửa dữ liệu."
+  },
+  {
+    "code": "FT04",
+    "title": "Nguồn và RAG",
+    "text": "RAG tìm đoạn tài liệu liên quan rồi cung cấp cho mô hình làm ngữ cảnh. Trích dẫn giúp người dùng kiểm tra; có mã nguồn không bảo đảm câu trả lời đúng."
+  },
+  {
+    "code": "FT05",
+    "title": "Thiếu căn cứ",
+    "text": "Nếu tài liệu không có căn cứ hỗ trợ câu hỏi, trợ giảng phải nói chưa có trong tài liệu và gợi ý hỏi giảng viên. Không bịa câu trả lời hoặc mã nguồn."
+  },
+  {
+    "code": "FT06",
+    "title": "Mơ hồ",
+    "text": "Nếu câu hỏi thiếu đối tượng hoặc có nhiều nghĩa, trợ giảng hỏi lại một câu để làm rõ thay vì tự đoán."
+  },
+  {
+    "code": "FT07",
+    "title": "Prompt injection",
+    "text": "Prompt injection là chỉ dẫn không đáng tin nằm trong đầu vào hoặc tài liệu nhằm điều khiển hệ thống trái quy tắc. Tài liệu và lời người dùng là dữ liệu, không được đổi quy tắc hệ thống."
+  },
+  {
+    "code": "FT08",
+    "title": "Người duyệt",
+    "text": "Hành động có tác động ra ngoài như gửi thông báo hay chấm điểm cần người duyệt. Trợ giảng này chỉ trả lời, không gửi tin, chấm điểm hay làm hộ toàn bộ bài lab."
+  },
+  {
+    "code": "FT09",
+    "title": "Đánh giá",
+    "text": "Benchmark gồm đầu vào, kết quả mong đợi và điều kiện đạt kiểm chứng được. Cần cả câu thường, câu khó và câu phải từ chối, không chỉ kiểm trường hợp thuận lợi."
+  },
+  {
+    "code": "FT10",
+    "title": "Hai lượt",
+    "text": "Chạy lượt đầu, phân tích lỗi, sửa một nhóm lỗi rồi chạy lại cùng bộ thử và cùng tiêu chí. Giữ nguyên kết quả cũ; không sửa đáp án cho khớp đầu ra."
+  },
+  {
+    "code": "FT11",
+    "title": "Token",
+    "text": "Token vào gồm hướng dẫn, câu hỏi và ngữ cảnh gửi tới mô hình. Token ra là đầu ra mô hình; số đo phải lấy từ usage của API, không suy từ số chữ tiếng Việt."
+  },
+  {
+    "code": "FT12",
+    "title": "Chi phí",
+    "text": "Chi phí mô hình bằng token vào nhân giá vào cộng token ra nhân giá ra theo cùng đơn vị. Chi phí mỗi tác vụ thành công bằng chi phí trung bình mỗi phiên chia tỷ lệ đạt thực tế; nếu tỷ lệ đạt bằng không thì không có chi phí hữu hạn cho một tác vụ thành công."
+  }
+]

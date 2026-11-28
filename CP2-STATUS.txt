@@ -1,0 +1,7 @@
+FIRE — CP2 NỘI DUNG ĐƯỢC BỔ SUNG MUỘN
+Cập nhật thực tế: 2026-11-28T14:21:23+07:00
+Đã có: Canvas và thay đổi; nguồn bằng chứng thật/tiến độ với số ban đầu và ví dụ metadata; sơ đồ spec §4; 24 câu thử tự viết; 3 metric; data card; chuẩn đạt bằng số; workflow giả chạy hết luồng.
+Không khai đã chốt chuẩn trước hạn CP2: metric/spec bản đầu tạo 28/11, sau hạn 27/11. Không có cách khắc phục ngược thời gian.
+Theo Phúc: BTC cho làm cá nhân và không cần submit form CP; không tiếp tục coi form/team là việc bị chặn.
+Giới hạn cho bước sau: pain chưa được xác minh; benchmark 0/24 nguồn thật; chưa hiệu chuẩn người thứ hai; chưa có AI thật, run-1/run-2, mô phỏng thật hoặc slide/video.
+Không dùng tín hiệu hỏi ngắn/hỏi tiếp để khẳng định AI sai hoặc tiết kiệm thời gian.
