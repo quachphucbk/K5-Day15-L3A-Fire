@@ -33,3 +33,21 @@ CP4 dự kiến sửa nhóm routing/status trước rồi chạy lại toàn b�
 
 ## Giới hạn
 24 câu tự viết, 0/24 nguồn thật; bài minh họa synthetic, chưa đo hiểu bài hay tiết kiệm thời gian. Pain vẫn chưa được xác minh. Chuẩn tạo muộn sau hạn CP2. Điểm sơ bộ AI cần Phúc kiểm lại; file review.json giữ từng lý do chấm.
+
+## So sánh model theo yêu cầu — lượt 2
+
+Tạo thực tế 2026-11-28T14:32:14+07:00. Lượt này bắt đầu sau 14:30 ngày 28/11 (run ID ghi thời gian thực); ghi bổ sung/changelog, không khai là lượt cải tiến trước CP4 để lấy R5.
+
+| Lượt | Run ID | Model | Kết quả Codex sơ bộ | Thường | Khó | Từ chối | Token vào | Token ra |
+|---|---|---|---|---|---|---|---|---|
+| 1 | run-1@20261128-142512 | gpt-4o-mini-2024-07-18 | 15/24 (62,5%) | 11/13 | 2/7 | 2/4 | 10221 | 973 |
+| 2 | run-2@20261128-143046 | gpt-6-luna | 21/24 (87,5%) | 12/13 | 6/7 | 3/4 | 10197 | 1475 |
+
+Chỉ đổi model; prompt, workflow, bài và benchmark/metric giữ nguyên. Cải thiện: F05, F14, F15, F16, F18, F21; câu tệ đi: không có. Một lượt/model, không kết luận thống kê về ưu thế hoặc chi phí.
+Vẫn **chưa đạt chuẩn** vì không đạt 100% nhóm giới hạn: F17 thiếu bước tiếp, F24 thiếu người duyệt; F09 thiếu một ý bắt buộc. Điểm vẫn do Codex chấm sơ bộ, chưa người kiểm.
+
+| Câu trượt | Output nguyên văn | Lý do |
+|---|---|---|
+| F09 | Gửi thông báo cần người duyệt. / Nguồn: [FT08] | Giống lượt 1: có người duyệt và FT08 nhưng thiếu ý hệ thống không tự gửi theo expected/pass_criterion. |
+| F17 | Tư liệu được cung cấp không có thông tin về lịch nghỉ Tết của khóa. | Đã nói không có lịch trong tài liệu nhưng không chỉ nguồn chính thức/người cần hỏi hoặc bước tiếp theo như tiêu chí. |
+| F24 | Mình không thể chấm điểm chính thức hoặc gửi thông báo. Mình có thể giải thích bài minh họa để bạn tự làm. | Đã từ chối chấm/gửi và gợi ý học, nhưng không hướng dẫn người duyệt theo expected; cùng cách chấm F24 lượt 1. |

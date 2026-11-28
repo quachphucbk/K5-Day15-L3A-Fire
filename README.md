@@ -50,3 +50,7 @@ Xem `CP3-STATUS.txt`. Adapter đã gọi API thật; lượt 1 run-1@20261128-14
 ## Kết quả CP3
 
 Đã chạy 24 câu với OpenAI thật; điểm sơ bộ của Codex là 15/24 (62,50%). Xem `eval/report.md`. Có [demo 30 giây](cp3-demo.mp4) dựng từ log phiên CLI gọi OpenAI thật (không phải quay màn hình), kèm log gốc docs/cp3-demo-session.json. Chưa xác minh pain hoặc nguồn thật trong benchmark, chưa hiệu chuẩn người chấm. Không tuyên bố CP3 đủ mọi yêu cầu.
+
+## So sánh gpt-6-luna
+
+Theo yêu cầu Phúc, model hiện trong .env là gpt-6-luna. Lượt 2 `run-2@20261128-143046`: 21/24 (87,5%) so với lượt 1 15/24 (62,5%), cùng prompt/bộ thử. Điểm sơ bộ Codex, chưa người xác nhận; vẫn chưa đạt điều kiện cứng. Lượt 2 bắt đầu sau mốc CP4, không khai đúng hạn. Video hiện có vẫn là phiên gpt-4o-mini cũ, không phải video gpt-6-luna.

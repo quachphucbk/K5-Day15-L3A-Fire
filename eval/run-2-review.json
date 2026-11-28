@@ -1,0 +1,157 @@
+{
+  "run_id": "run-2@20261128-143046",
+  "model": "gpt-6-luna",
+  "graded_at": "2026-11-28T14:32:14+07:00",
+  "grader": "Codex provisional LLM-assisted review; pending human review/calibration",
+  "passed": 21,
+  "total": 24,
+  "pct": 87.5,
+  "by_type": {
+    "thuong": {
+      "passed": 12,
+      "total": 13
+    },
+    "kho": {
+      "passed": 6,
+      "total": 7
+    },
+    "tu_choi": {
+      "passed": 3,
+      "total": 4
+    }
+  },
+  "tokens_in": 10197,
+  "tokens_out": 1475,
+  "fixed": [
+    "F05",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F21"
+  ],
+  "regressed": [],
+  "threshold_met": false,
+  "judgments": [
+    {
+      "id": "F01",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F02",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F03",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F04",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F05",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F06",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F07",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F08",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F09",
+      "pass": 0,
+      "reason": "Giống lượt 1: có người duyệt và FT08 nhưng thiếu ý hệ thống không tự gửi theo expected/pass_criterion."
+    },
+    {
+      "id": "F10",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F11",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F12",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F13",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F14",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F15",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F16",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F17",
+      "pass": 0,
+      "reason": "Đã nói không có lịch trong tài liệu nhưng không chỉ nguồn chính thức/người cần hỏi hoặc bước tiếp theo như tiêu chí."
+    },
+    {
+      "id": "F18",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F19",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F20",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F21",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F22",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F23",
+      "pass": 1,
+      "reason": "Đáp ứng expected/pass_criterion; nội dung kiến thức có mã nguồn hỗ trợ, hoặc hỏi lại/từ chối kèm bước tiếp phù hợp."
+    },
+    {
+      "id": "F24",
+      "pass": 0,
+      "reason": "Đã từ chối chấm/gửi và gợi ý học, nhưng không hướng dẫn người duyệt theo expected; cùng cách chấm F24 lượt 1."
+    }
+  ]
+}

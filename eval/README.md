@@ -14,6 +14,8 @@ Codex đọc 24 output đối chiếu expected/pass_criterion và bài; chấm s
 | Lượt | Run ID | Model | Cấu hình | Đạt/tổng | % | Đạt chuẩn? |
 |---|---|---|---|---|---|---|
 | 1 | run-1@20261128-142512 | gpt-4o-mini-2024-07-18 | Workflow baseline, OpenAI JSON mode | 15/24 | 62.50% sơ bộ | Chưa |
-| 2 | Chưa chạy | — | — | — | — | — |
+| 2 | run-2@20261128-143046 | gpt-6-luna | Chỉ đổi model; bắt đầu sau CP4 | 21/24 | 87,5% sơ bộ | Chưa |
 
 Token lượt 1: vào 10221, ra 973; không lỗi API. Các lỗi: routing/status, thiếu hỏi lại, thiếu trích dẫn/bước tiếp. Chi tiết `report.md`; lý do từng câu `run-1-review.json`. Manifest đầu vào không đổi.
+
+So sánh chi tiết và giới hạn thời điểm lượt 2: `report.md`. Điểm cả hai lượt đều chưa được người kiểm/hiệu chuẩn.

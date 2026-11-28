@@ -1,6 +1,6 @@
 NỐI OPENAI — FIRE
 1. Mở .env trong thư mục repo; điền API_KEY sau dấu = và lưu. Không gửi key trong chat.
-2. MODEL_PROVIDER=openai; MODEL_NAME=gpt-4o-mini mặc định, có thể thay bằng model tài khoản hỗ trợ JSON mode/Chat Completions.
+2. MODEL_PROVIDER=openai; MODEL_NAME=gpt-6-luna hiện tại (trước đó dùng gpt-4o-mini), có thể thay bằng model tài khoản hỗ trợ JSON mode/Chat Completions.
 3. python3 run.py eval --try
 4. Thấy token thật >0 rồi mới python3 run.py eval.
 5. Không ghi pass cho mock; không sửa output/token của lượt thật. Chỉ điền pass/ghi_chu sau khi chấm.

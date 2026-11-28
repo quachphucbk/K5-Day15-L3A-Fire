@@ -97,3 +97,5 @@ Quách Ngọc Phúc: người làm cá nhân; Codex hỗ trợ dựng khung, so�
 | 2026-11-28T14:23:51+07:00 | Thêm adapter OpenAI, hướng dẫn .env và manifest đầu vào | Chuẩn bị CP3, chưa có lượt AI thật; giữ nguyên metric/benchmark |
 
 | 2026-11-28T14:27:24+07:00 | Chạy OpenAI thật lượt 1 và ghi điểm Codex sơ bộ 15/24, không đổi metric/benchmark | Tiến hành CP3, lưu lỗi và giới hạn trung thực |
+
+| 2026-11-28T14:32:14+07:00 | Đổi .env sang gpt-6-luna, chạy run-2@20261128-143046, điểm Codex sơ bộ 21/24 | Yêu cầu Phúc so sánh model; sau CP4, giữ nguyên chuẩn/bộ thử và mọi kết quả lượt 1 |
